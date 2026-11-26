@@ -1,0 +1,141 @@
+@import 'tailwindcss';
+
+/*
+ * Tokens de design — A.F Diamond International
+ * Cada token declarado em @theme vira uma CSS variable (ex.: --color-navy-900)
+ * e uma utility do Tailwind (ex.: bg-navy-900, rounded-card, shadow-card).
+ *
+ * Contraste (WCAG AA):
+ *  - gold-500 sobre navy-900/950 → ~5.2:1 ✔ (texto normal)
+ *  - navy-950 sobre gold-500     → ~5.5:1 ✔ (texto de botão)
+ *  - gold-500 sobre branco       → ~3.1:1 ✘ para texto pequeno → use gold-700 em fundos claros
+ */
+@theme {
+  /* ---------- Cores de marca ---------- */
+  --color-navy-950: #071428; /* azul-escuro */
+  --color-navy-900: #0b1f3a; /* azul-marinho (primária) */
+  --color-navy-800: #132c4f;
+  --color-navy-700: #1d3a63;
+
+  --color-gold-300: #e2c58a;
+  --color-gold-400: #cfa24a; /* hover do CTA */
+  --color-gold-500: #b8892d; /* acento / CTA */
+  --color-gold-600: #9c7224;
+  --color-gold-700: #7f5c1c; /* dourado acessível sobre fundo claro */
+
+  --color-white: #ffffff;
+  --color-offwhite: #f6f4ef;
+  --color-sand: #e7e2d6; /* bordas finas em fundo claro */
+
+  --color-forest-900: #14532d; /* somente seção alimentícia */
+  --color-graphite-900: #1a1a1a; /* somente seção ouro */
+
+  --color-ink: #0b1f3a; /* texto principal em fundo claro */
+  --color-muted: #4a5568; /* texto secundário em fundo claro (7.5:1 no branco) */
+  --color-muted-inverse: #b9c3d3; /* texto secundário em fundo escuro */
+
+  /* ---------- Tipografia ---------- */
+  --font-serif: var(--font-playfair), 'Libre Baskerville', Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --tracking-eyebrow: 0.24em;
+
+  --text-display: clamp(2.5rem, 1.6rem + 3.6vw, 4.5rem);
+  --text-display--line-height: 1.05;
+  --text-heading: clamp(1.875rem, 1.4rem + 1.9vw, 3rem);
+  --text-heading--line-height: 1.15;
+
+  /* ---------- Espaçamentos ---------- */
+  --spacing-gutter: clamp(1.25rem, 0.8rem + 2vw, 2.5rem); /* padding lateral do Container */
+  --spacing-section: clamp(4rem, 2.8rem + 5vw, 8rem); /* respiro vertical entre seções */
+  --spacing-stack: 1.5rem;
+
+  --container-site: 80rem; /* 1280px */
+  --container-prose: 42rem;
+
+  /* ---------- Raios ---------- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-card: 6px;
+  --radius-pill: 9999px;
+
+  /* ---------- Sombras ---------- */
+  --shadow-soft: 0 1px 2px rgb(7 20 40 / 0.06), 0 1px 1px rgb(7 20 40 / 0.04);
+  --shadow-card: 0 10px 30px -12px rgb(7 20 40 / 0.18);
+  --shadow-elevated: 0 24px 48px -16px rgb(7 20 40 / 0.35);
+  --shadow-gold: 0 8px 24px -8px rgb(184 137 45 / 0.45);
+
+  /* ---------- Movimento ---------- */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Entrada do hero em CSS puro: roda antes da hidratação (não atrasa LCP nem depende de JS).
+     Com prefers-reduced-motion, a regra global zera a duração. */
+  --animate-fade-up: fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --focus-ring: var(--color-gold-500);
+    --header-height: 4.5rem;
+  }
+
+  @media (min-width: 64rem) {
+    :root {
+      --header-height: 5.5rem;
+    }
+  }
+
+  html {
+    scroll-padding-top: calc(var(--header-height) + 1rem);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-serif text-balance;
+    /* Playfair usa algarismos old-style por padrão ("EN 590" desalinhado) */
+    font-variant-numeric: lining-nums;
+  }
+
+  /* Foco visível em tudo que é interativo */
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 3px;
+    border-radius: var(--radius-xs);
+  }
+
+  ::selection {
+    background: var(--color-gold-300);
+    color: var(--color-navy-950);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

@@ -1,0 +1,750 @@
+{
+  "Metadata": {
+    "title": "A.F Diamond International — Petroleum, Commodities and Precious Metals",
+    "description": "Consulting, representation and brokerage of petroleum products, food commodities, gold and precious metals for international B2B buyers.",
+    "siteName": "A.F Diamond International",
+    "keywords": "commodity brokerage, petroleum products, Brazilian sugar export, soybeans, corn, coffee, cotton, Halal meat, gold, precious metals, international trade, Brazil",
+    "designSystemTitle": "Design system (internal)"
+  },
+  "Navigation": {
+    "label": "Main navigation",
+    "footerLabel": "Footer navigation",
+    "legalLabel": "Legal links",
+    "homeAria": "A.F diamond — home page",
+    "menuTitle": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Home",
+    "services": "Services",
+    "petroleum": "Petroleum",
+    "commodities": "Commodities",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use"
+  },
+  "LocaleSwitcher": {
+    "label": "Language",
+    "short": { "pt-BR": "PT", "en": "EN" },
+    "name": { "pt-BR": "Português (Brasil)", "en": "English" }
+  },
+  "WhatsApp": {
+    "prefill": "Hello! I found A.F Diamond International through your website and would like to talk to your team.",
+    "floatingLabel": "Chat with our team on WhatsApp (opens in a new tab)"
+  },
+  "Footer": {
+    "phrase": "International trade. More opportunities for a world in motion.",
+    "navTitle": "Navigation",
+    "contactTitle": "Contact",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "copyright": "© {year} {legalName}. All rights reserved.",
+    "cnpj": "CNPJ (Brazilian company ID): {cnpj}"
+  },
+  "Pages": {
+    "services": {
+      "metaTitle": "Services",
+      "metaDescription": "Consulting, representation and brokerage in petroleum products, food commodities, gold and precious metals.",
+      "eyebrow": "Services",
+      "title": "End-to-end representation and brokerage",
+      "description": "From counterparty qualification to contract execution, we support every stage of the negotiation between international buyers and suppliers."
+    },
+    "petroleum": {
+      "metaTitle": "Petroleum products — EN 590 Diesel, Jet A-1, Gasoil, Urea and Sulphur",
+      "metaDescription": "Representation and brokerage of EN 590 10 ppm diesel, Jet A-1, D2 gasoil, 46% urea and industrial-grade sulphur for qualified international buyers. Terms on request.",
+      "eyebrow": "Petroleum",
+      "title": "Petroleum products",
+      "description": "We represent petroleum product suppliers before qualified international buyers. Commercial terms on request, subject to qualification."
+    },
+    "commodities": {
+      "metaTitle": "Commodities — ICUMSA 45 and VHP Sugar, Soybeans, Corn, Coffee, Cotton, Meat and Gold",
+      "metaDescription": "Representation and brokerage of Brazilian sugar, soybeans, corn, coffee, cotton, beef and chicken (with Halal requirements met) and gold under enhanced due diligence. Terms on request.",
+      "eyebrow": "Commodities",
+      "title": "Food commodities and gold",
+      "description": "Sugar, soybeans, corn, coffee, cotton, beef and poultry — including Halal requirements through certified partners — as well as gold and precious metals."
+    },
+    "contact": {
+      "metaTitle": "Contact",
+      "metaDescription": "Talk to the A.F Diamond International team or request a quote.",
+      "eyebrow": "Contact",
+      "title": "Talk to our team",
+      "description": "We work with qualified buyers and suppliers. Send your request via WhatsApp and our team will get back to you with the next steps."
+    },
+    "privacy": {
+      "metaTitle": "Privacy Policy",
+      "metaDescription": "How A.F Diamond International handles personal data, in compliance with Brazil's LGPD.",
+      "eyebrow": "LGPD",
+      "title": "Privacy Policy",
+      "description": "This policy is under legal review and will be published on this page. If you have questions about your personal data, please contact our team."
+    },
+    "terms": {
+      "metaTitle": "Terms of Use",
+      "metaDescription": "Terms of use for the A.F Diamond International website.",
+      "eyebrow": "Terms",
+      "title": "Terms of Use",
+      "description": "The terms of use for this website are under legal review and will be published on this page."
+    }
+  },
+  "Company": {
+    "tagline": "Connections that create opportunities",
+    "ceo": {
+      "role": "CEO — Egyptian lawyer specialized in international commercial contracts"
+    },
+    "addresses": {
+      "headquarters": "Headquarters",
+      "branch": "Branch office"
+    },
+    "cnpjLabel": "CNPJ (Brazilian company ID)"
+  },
+  "Common": {
+    "ctaWhatsapp": "Talk to our team",
+    "ctaQuote": "Request a Quote",
+    "learnMore": "Learn more",
+    "onRequest": "On request, subject to qualification",
+    "compliance": "We only work with qualified counterparties and in compliance with international sanctions.",
+    "illustrativeImages": "Images for illustrative purposes only",
+    "skipToContent": "Skip to content"
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Global trade, solid relationships",
+      "title": "Consulting and brokerage in <gold>commodities and petroleum products</gold>",
+      "description": "We represent exporters and connect buyers and suppliers in Brazil, Latin America and other international markets, backed by formal contracts and verifiable documentation.",
+      "seal": {
+        "title": "Products that move the world",
+        "items": {
+          "petroleum": "Petroleum products",
+          "food": "Food commodities",
+          "gold": "Gold and precious metals"
+        }
+      }
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Solutions for international business",
+      "description": "We support every stage of the commercial operation, from initial analysis to contract execution.",
+      "items": {
+        "consulting": {
+          "title": "Consulting",
+          "body": "Market analysis, deal structuring and guidance on documentation and requirements for each destination."
+        },
+        "representation": {
+          "title": "Representation",
+          "body": "We represent Brazilian exporters and producers before qualified international buyers."
+        },
+        "brokerage": {
+          "title": "Business brokerage",
+          "body": "We connect buyers and suppliers and follow the negotiation through to contract execution."
+        }
+      }
+    },
+    "trust": {
+      "title": "Why work with A.F diamond",
+      "items": {
+        "markets": {
+          "title": "International markets",
+          "body": "Middle East, Africa, Asia, Europe and Latin America."
+        },
+        "relationships": {
+          "title": "Long-term relationships",
+          "body": "Partnerships built on transparency and close follow-up."
+        },
+        "opportunities": {
+          "title": "Focus on opportunities",
+          "body": "We connect qualified demand and supply."
+        },
+        "global": {
+          "title": "Global reach",
+          "body": "Operations run from Brazil with counterparties in different countries."
+        }
+      }
+    },
+    "security": {
+      "eyebrow": "Compliance",
+      "title": "How we ensure operational security",
+      "description": "We follow defined processes to reduce risk at every stage of the negotiation.",
+      "items": {
+        "kyc": {
+          "title": "Counterparty qualification (KYC/AML)",
+          "body": "Before moving forward, we verify the registration, documentation and background of the parties involved, following KYC and anti-money laundering procedures."
+        },
+        "contracts": {
+          "title": "Formal contracts reviewed by a lawyer",
+          "body": "Negotiated terms are formalized in a contract and reviewed by a lawyer specialized in international commercial contracts."
+        },
+        "sanctions": {
+          "title": "Compliance with international sanctions",
+          "body": "Parties and transactions are screened against OFAC, European Union and UN sanctions lists."
+        }
+      }
+    }
+  },
+  "Breadcrumb": {
+    "label": "Breadcrumb"
+  },
+  "Compliance": {
+    "title": "Compliance notice",
+    "sanctions": "We do not broker transactions involving parties, vessels, origins or destinations subject to OFAC, European Union or UN sanctions.",
+    "qualification": "Every proposal is subject to prior counterparty qualification (KYC/AML) and confirmation by the represented suppliers. Price, volume and timelines are discussed on request only.",
+    "disclaimer": "The information on this page is for reference only and does not constitute a commercial offer. Contractual specifications are set out in the contract and confirmed by independent inspection."
+  },
+  "CtaBand": {
+    "eyebrow": "Next step",
+    "title": "Let's talk about your requirements",
+    "description": "Tell us what you need and our team will get back to you with the next steps, after qualification."
+  },
+  "Products": {
+    "common": {
+      "onRequest": "On request",
+      "requestQuote": "Request a Quote",
+      "requestQuoteFor": "Request a quote for {product}",
+      "standard": "Reference",
+      "attributes": "Reference parameters",
+      "specsOnRequest": "Full specifications on request.",
+      "categories": {
+        "fuels": "Fuel",
+        "fertilizers": "Fertilizer",
+        "industrial": "Industrial input",
+        "sugar": "Sugar",
+        "grains": "Grains",
+        "coffee": "Coffee",
+        "cotton": "Cotton",
+        "beef": "Beef",
+        "poultry": "Poultry"
+      }
+    },
+    "custom": {
+      "title": "Can't find your product?",
+      "body": "We work with a network of represented suppliers. Send us the specification and destination, and we will assess the feasibility of the transaction."
+    },
+    "items": {
+      "diesel-en590": {
+        "name": "EN 590 Diesel 10 ppm",
+        "subtitle": "Ultra-low sulphur diesel (ULSD)",
+        "standard": "EN 590",
+        "spec": "Automotive diesel fuel meeting the European EN 590 standard, with a maximum sulphur content of 10 mg/kg.",
+        "imageAlt": "Gold line illustration of a fuel droplet",
+        "attributes": {
+          "a1": { "label": "Sulphur", "value": "≤ 10 mg/kg" },
+          "a2": { "label": "Cetane number", "value": "≥ 51" },
+          "a3": { "label": "Density at 15 °C", "value": "820–845 kg/m³" }
+        }
+      },
+      "jet-a1": {
+        "name": "Jet A-1",
+        "subtitle": "Aviation turbine kerosene",
+        "standard": "ASTM D1655 · DEF STAN 91-091",
+        "spec": "Aviation turbine fuel meeting ASTM D1655 and DEF STAN 91-091, with requirements for freezing point, flash point and thermal stability.",
+        "imageAlt": "Gold line illustration of an aircraft",
+        "attributes": {
+          "a1": { "label": "Flash point", "value": "≥ 38 °C" },
+          "a2": { "label": "Freezing point", "value": "≤ −47 °C" },
+          "a3": { "label": "Density at 15 °C", "value": "775–840 kg/m³" }
+        }
+      },
+      "gasoil-d2": {
+        "name": "D2 Gasoil",
+        "subtitle": "Heating oil",
+        "standard": "ASTM D396 Grade No. 2 or GOST 305, as per contract",
+        "spec": "Middle distillate for heating and power generation. The applicable specification is set out in the contract; the parameters below refer to ASTM D396 Grade No. 2.",
+        "imageAlt": "Gold line illustration of a flame",
+        "attributes": {
+          "a1": { "label": "Flash point", "value": "≥ 38 °C" },
+          "a2": { "label": "Viscosity at 40 °C", "value": "1.9–4.1 mm²/s" },
+          "a3": { "label": "Sulphur content", "value": "As per contracted grade" }
+        }
+      },
+      "urea-46": {
+        "name": "Urea 46%",
+        "subtitle": "Agricultural grade (fertilizer)",
+        "standard": "Commercial specification set out in the contract",
+        "spec": "Solid nitrogen fertilizer with a minimum nitrogen content of 46%, granular or prilled, for agricultural use.",
+        "imageAlt": "Gold line illustration of granules",
+        "attributes": {
+          "a1": { "label": "Total nitrogen", "value": "≥ 46% (w/w)" },
+          "a2": { "label": "Biuret", "value": "≤ 1.0% (w/w)" },
+          "a3": { "label": "Moisture", "value": "≤ 0.5% (w/w)" }
+        }
+      },
+      "sulphur": {
+        "name": "Sulphur",
+        "subtitle": "Industrial grade",
+        "standard": "Commercial specification set out in the contract",
+        "spec": "High-purity elemental sulphur recovered from petroleum refining and natural gas processing, for the chemical and fertilizer industries.",
+        "imageAlt": "Gold line illustration of crystals",
+        "attributes": {
+          "a1": { "label": "Purity", "value": "≥ 99.5% S (dry basis)" },
+          "a2": { "label": "Form", "value": "Granular, lump or flake" },
+          "a3": { "label": "Applications", "value": "Sulphuric acid and fertilizers" }
+        }
+      },
+      "sugar-icumsa-45": {
+        "name": "ICUMSA 45 Sugar",
+        "subtitle": "Refined white sugar",
+        "standard": "Colour measured by the ICUMSA method",
+        "spec": "High-purity refined white sugar with a maximum colour of 45 ICUMSA units, for direct consumption and the food and beverage industry.",
+        "imageAlt": "Gold line illustration of sugar cubes",
+        "attributes": {
+          "a1": { "label": "ICUMSA colour", "value": "≤ 45 IU" },
+          "a2": { "label": "Polarization", "value": "≥ 99.8 °Z" },
+          "a3": { "label": "Origin", "value": "Brazil" }
+        }
+      },
+      "sugar-vhp": {
+        "name": "VHP Sugar",
+        "subtitle": "Very High Polarization raw sugar",
+        "standard": "Colour measured by the ICUMSA method",
+        "spec": "Raw cane sugar with high polarization, intended for refining in the destination country.",
+        "imageAlt": "Gold line illustration of sugar crystals",
+        "attributes": {
+          "a1": { "label": "Polarization", "value": "≥ 99.3 °Z" },
+          "a2": { "label": "ICUMSA colour", "value": "As per contract" },
+          "a3": { "label": "Origin", "value": "Brazil" }
+        }
+      },
+      "soybean": {
+        "name": "Soybeans",
+        "subtitle": "For crushing (GMO or non-GMO, as per contract)",
+        "standard": "Export standard set out in the contract",
+        "spec": "Soybeans for crushing into meal and oil, with moisture, foreign matter and protein content set out in the contract.",
+        "imageAlt": "Gold line illustration of soybeans",
+        "attributes": {
+          "a1": { "label": "Moisture", "value": "≤ 14%" },
+          "a2": { "label": "Protein", "value": "As per contract" },
+          "a3": { "label": "Origin", "value": "Brazil" }
+        }
+      },
+      "corn": {
+        "name": "Yellow corn",
+        "subtitle": "Feed grade",
+        "standard": "Export standard set out in the contract",
+        "spec": "Yellow corn for animal nutrition and industrial processing.",
+        "imageAlt": "Gold line illustration of an ear of corn",
+        "attributes": {
+          "a1": { "label": "Moisture", "value": "≤ 14%" },
+          "a2": { "label": "Damaged kernels", "value": "As per contract" },
+          "a3": { "label": "Origin", "value": "Brazil" }
+        }
+      },
+      "coffee-arabica": {
+        "name": "Arabica green coffee",
+        "subtitle": "Raw beans (Coffea arabica)",
+        "standard": "Brazilian Official Classification (COB)",
+        "spec": "Arabica green coffee graded by type, screen size and cup quality, from Brazilian producing regions.",
+        "imageAlt": "Gold line illustration of coffee beans",
+        "attributes": {
+          "a1": { "label": "Grading", "value": "Type, screen and cup" },
+          "a2": { "label": "Packing", "value": "60 kg bags or big bags" },
+          "a3": { "label": "Origin", "value": "Brazil" }
+        }
+      },
+      "coffee-conilon": {
+        "name": "Conilon green coffee",
+        "subtitle": "Robusta (Coffea canephora)",
+        "standard": "Brazilian Official Classification (COB)",
+        "spec": "Conilon (robusta) green coffee for roasting, blends and the soluble coffee industry.",
+        "imageAlt": "Gold line illustration of conilon coffee beans",
+        "attributes": {
+          "a1": { "label": "Grading", "value": "Type and screen" },
+          "a2": { "label": "Packing", "value": "60 kg bags or big bags" },
+          "a3": { "label": "Origin", "value": "Brazil" }
+        }
+      },
+      "cotton": {
+        "name": "Raw cotton (lint)",
+        "subtitle": "Spinning fibre",
+        "standard": "HVI instrument classification",
+        "spec": "Cotton lint classified by HVI instrument for length, strength, uniformity and micronaire.",
+        "imageAlt": "Gold line illustration of a cotton boll",
+        "attributes": {
+          "a1": { "label": "Classification", "value": "HVI and visual" },
+          "a2": { "label": "Packing", "value": "Pressed bales" },
+          "a3": { "label": "Origin", "value": "Brazil" }
+        }
+      },
+      "beef": {
+        "name": "Beef",
+        "subtitle": "Boneless cuts, frozen or chilled",
+        "standard": "SIF-inspected plants approved for the destination country",
+        "spec": "Forequarter and hindquarter beef cuts from plants under Brazil's Federal Inspection Service (SIF), approved for export to the destination country.",
+        "imageAlt": "Gold line illustration of a beef cut",
+        "attributes": {
+          "a1": { "label": "Presentation", "value": "Frozen or chilled" },
+          "a2": { "label": "Cuts", "value": "See cut map" },
+          "a3": { "label": "Origin", "value": "Brazil" }
+        }
+      },
+      "poultry": {
+        "name": "Chicken",
+        "subtitle": "Whole chicken and frozen cuts",
+        "standard": "SIF-inspected plants approved for the destination country",
+        "spec": "Whole chicken and frozen cuts from plants under Brazil's Federal Inspection Service (SIF), approved for export to the destination country.",
+        "imageAlt": "Gold line illustration of a chicken drumstick",
+        "attributes": {
+          "a1": { "label": "Presentation", "value": "Frozen (IQF or block)" },
+          "a2": { "label": "Cuts", "value": "See list of cuts" },
+          "a3": { "label": "Origin", "value": "Brazil" }
+        }
+      },
+      "gold": {
+        "name": "Gold and precious metals",
+        "subtitle": "Subject to enhanced due diligence",
+        "spec": "Brokerage of gold and precious metals transactions with proven legal origin, subject to enhanced due diligence."
+      }
+    }
+  },
+  "Petroleum": {
+    "breadcrumb": "Petroleum products",
+    "hero": {
+      "eyebrow": "Petroleum products",
+      "title": "Fuels, fertilizers and industrial inputs",
+      "description": "We represent suppliers of petroleum products and industrial inputs before qualified international buyers, with specifications meeting the applicable standards. Commercial terms on request."
+    },
+    "products": {
+      "eyebrow": "Portfolio",
+      "title": "Products we represent",
+      "description": "Reference parameters. Final specification, origin and commercial terms are set out in the contract and confirmed by independent inspection."
+    },
+    "specs": {
+      "eyebrow": "Quality",
+      "title": "Specifications and documentation",
+      "standardsBody": "Specifications follow the technical standards applicable to each product and destination market — for example, EN 590 for automotive diesel and ASTM D1655 / DEF STAN 91-091 for Jet A-1. Contractual values are set out in the sale and purchase agreement.",
+      "standardsTitle": "Reference standards",
+      "standards": {
+        "en590": { "code": "EN 590", "label": "Automotive diesel" },
+        "astmD1655": { "code": "ASTM D1655", "label": "Aviation turbine fuel (Jet A-1)" },
+        "defStan": { "code": "DEF STAN 91-091", "label": "Aviation turbine fuel (Jet A-1)" },
+        "astmD396": { "code": "ASTM D396", "label": "Fuel oils for heating" }
+      },
+      "inspection": {
+        "title": "Independent inspection",
+        "body": "Quantity and quality verification by an independent inspection company — such as SGS, Intertek or Saybolt — is part of the process. The inspector is agreed between the parties and the report is issued at the time of the transaction."
+      },
+      "documents": {
+        "title": "Typical transaction documents",
+        "items": {
+          "coq": "Supplier's certificate of quality (CoQ)",
+          "origin": "Certificate of origin",
+          "bl": "Bill of lading (B/L)",
+          "qq": "Quantity and quality (Q&Q) inspection report"
+        },
+        "note": "The documents required for each transaction are set out in the contract."
+      }
+    },
+    "process": {
+      "eyebrow": "Process",
+      "title": "How a transaction works",
+      "description": "Each stage is documented and only moves forward once the previous one is complete.",
+      "steps": {
+        "briefing": {
+          "title": "Briefing",
+          "body": "We map the requirement: product, specification, destination, intended Incoterm and schedule."
+        },
+        "qualification": {
+          "title": "Qualification",
+          "body": "KYC/AML verification of the parties and screening against international sanctions lists."
+        },
+        "proposal": {
+          "title": "Proposal and LOI",
+          "body": "Presentation of the represented supplier's proposal and formal expression of interest through a letter of intent (LOI)."
+        },
+        "contract": {
+          "title": "Contract and payment",
+          "body": "Sale and purchase agreement reviewed by a lawyer, with the payment instruments agreed between the parties."
+        },
+        "logistics": {
+          "title": "Inspection and logistics",
+          "body": "Independent quantity and quality inspection at loading and logistics coordination under the agreed Incoterm."
+        }
+      }
+    },
+    "cta": {
+      "title": "Looking for one of these products?",
+      "description": "Send us the product, specification, destination and intended Incoterm. Our team will get back to you with the next steps, after qualification."
+    },
+    "jsonld": {
+      "name": "Representation and brokerage of petroleum products",
+      "serviceType": "Commercial brokerage of fuels, fertilizers and industrial inputs",
+      "catalogName": "Petroleum products and industrial inputs"
+    }
+  },
+  "Commodities": {
+    "breadcrumb": "Commodities",
+    "hero": {
+      "eyebrow": "Commodities",
+      "title": "Food commodities, gold and precious metals",
+      "description": "We represent Brazilian producers and exporters of sugar, grains, coffee, cotton and animal protein before qualified international buyers. Specifications and commercial terms on request."
+    },
+    "tabs": {
+      "label": "Filter by category",
+      "all": "All",
+      "sugar": "Sugar",
+      "grains": "Soybeans & corn",
+      "coffee": "Coffee",
+      "cotton": "Cotton",
+      "meat": "Meat",
+      "gold": "Gold & metals"
+    },
+    "groups": {
+      "sugar": {
+        "eyebrow": "Sugar",
+        "title": "Cane sugar",
+        "description": "Refined and raw sugar from Brazilian mills, with colour and polarization determined by ICUMSA methods."
+      },
+      "grains": {
+        "eyebrow": "Grains",
+        "title": "Soybeans and corn",
+        "description": "Brazilian-origin grains for crushing, animal nutrition and industrial processing."
+      },
+      "coffee": {
+        "eyebrow": "Coffee",
+        "title": "Green coffee",
+        "description": "Arabica and conilon from Brazilian producing regions, graded under the Brazilian Official Classification."
+      },
+      "cotton": {
+        "eyebrow": "Cotton",
+        "title": "Raw cotton",
+        "description": "Brazilian fibre for the textile industry, classified by HVI instrument."
+      }
+    },
+    "meat": {
+      "eyebrow": "Meat",
+      "title": "Animal protein",
+      "description": "Beef and chicken from Brazilian plants approved for export to the destination country.",
+      "beef": {
+        "title": "Beef"
+      },
+      "cutMap": {
+        "title": "Cut map",
+        "description": "Select a cut on the diagram or in the list to see details and request a quote.",
+        "diagramNote": "Illustrative diagram using Brazilian cut names. Equivalence with the destination country's nomenclature is set out in the contract.",
+        "groups": {
+          "forequarter": "Forequarter",
+          "plate": "Plate and flank",
+          "hindquarter": "Hindquarter"
+        },
+        "cuts": {
+          "pescoco": {
+            "name": "Neck",
+            "alt": "Pescoço",
+            "description": "Forequarter cut with plenty of connective tissue, suited to slow cooking and mincing."
+          },
+          "cupim": {
+            "name": "Hump",
+            "alt": "Cupim",
+            "description": "Cut typical of zebu breeds, with marbled fat, suited to slow roasting."
+          },
+          "acem": {
+            "name": "Chuck roll",
+            "alt": "Acém",
+            "description": "Versatile forequarter cut for roasts, stews and mincing."
+          },
+          "paleta": {
+            "name": "Shoulder clod",
+            "alt": "Paleta",
+            "description": "Forequarter cut suited to roasts and braises."
+          },
+          "peito": {
+            "name": "Brisket",
+            "alt": "Peito",
+            "description": "Long-fibred cut, suited to slow cooking and smoking."
+          },
+          "musculoDianteiro": {
+            "name": "Fore shank",
+            "alt": "Músculo dianteiro",
+            "description": "Collagen-rich cut, suited to stocks and braises."
+          },
+          "costela": {
+            "name": "Short plate / ribs",
+            "alt": "Costela",
+            "description": "Part of the plate, suited to slow roasting."
+          },
+          "fraldinha": {
+            "name": "Flank (bavette)",
+            "alt": "Fraldinha",
+            "description": "Thin, flavourful cut from the flank, suited to grilling."
+          },
+          "contrafile": {
+            "name": "Striploin",
+            "alt": "Contrafilé",
+            "description": "Premium hindquarter cut, tender with a fat cap, suited to grilling."
+          },
+          "fileMignon": {
+            "name": "Tenderloin",
+            "alt": "Filé-mignon",
+            "description": "The most tender cut, located beneath the striploin."
+          },
+          "alcatra": {
+            "name": "Rump / top sirloin",
+            "alt": "Alcatra",
+            "description": "Premium hindquarter cut that includes the rump centre and tri-tip."
+          },
+          "picanha": {
+            "name": "Rump cap (picanha)",
+            "alt": "Picanha",
+            "description": "Premium hindquarter cut with a fat cap, highly valued for grilling."
+          },
+          "patinho": {
+            "name": "Knuckle",
+            "alt": "Patinho",
+            "description": "Lean hindquarter cut for steaks, mincing and quick cooking."
+          },
+          "coxaoMole": {
+            "name": "Topside",
+            "alt": "Coxão mole",
+            "description": "Tender, lean hindquarter cut for steaks and roasts."
+          },
+          "coxaoDuro": {
+            "name": "Outside flat (silverside)",
+            "alt": "Coxão duro",
+            "description": "Firm hindquarter cut, suited to slow cooking."
+          },
+          "lagarto": {
+            "name": "Eye of round",
+            "alt": "Lagarto",
+            "description": "Lean, cylindrical cut for roasts and cold cuts."
+          },
+          "musculoTraseiro": {
+            "name": "Hind shank",
+            "alt": "Músculo traseiro",
+            "description": "Collagen-rich cut, suited to stocks and braises."
+          }
+        }
+      },
+      "poultry": {
+        "title": "Chicken",
+        "cutsTitle": "Cuts available for quotation",
+        "cutsDescription": "Standard export cuts. Availability and specification are confirmed for each transaction.",
+        "presentation": "Frozen, individually quick-frozen (IQF) or in blocks, as per contract.",
+        "cuts": {
+          "whole": { "name": "Whole chicken", "alt": "Frango inteiro" },
+          "breast": { "name": "Bone-in breast", "alt": "Peito com osso" },
+          "breastFillet": { "name": "Breast fillet", "alt": "Filé de peito" },
+          "wholeWing": { "name": "Whole wing", "alt": "Asa inteira" },
+          "drumette": { "name": "Drumette", "alt": "Coxinha da asa" },
+          "midJoint": { "name": "Mid-joint wing", "alt": "Meio da asa" },
+          "drumstick": { "name": "Drumstick", "alt": "Coxa" },
+          "thigh": { "name": "Thigh", "alt": "Sobrecoxa" },
+          "legQuarter": { "name": "Leg quarter", "alt": "Coxa e sobrecoxa" },
+          "paws": { "name": "Paws", "alt": "Pés" }
+        }
+      },
+      "halal": {
+        "title": "Halal requirements",
+        "lead": "Halal requirements are met through approved processing plants and recognized certification bodies.",
+        "body": "Slaughter and processing follow the requirements of the destination country, with certification issued by a body recognized by the local authority, for each transaction.",
+        "note": "We do not display third-party seals. Halal documentation is provided with each transaction, issued by the responsible certification body."
+      }
+    },
+    "gold": {
+      "eyebrow": "Gold and precious metals",
+      "title": "Transactions under enhanced due diligence",
+      "description": "We broker gold and precious metals transactions only when the legal origin and chain of custody can be proven.",
+      "scope": "Every enquiry undergoes a prior review before any proposal. This page is not an offer of product; terms are discussed on request, after qualification.",
+      "dueDiligence": {
+        "eyebrow": "Mandatory requirement",
+        "title": "Enhanced due diligence",
+        "lead": "Because this market carries a high risk of money laundering and illicit origin, every transaction requires:",
+        "items": {
+          "origin": {
+            "title": "Proven legal origin",
+            "body": "Evidence of the lawful origin of the metal, with documents verifiable with the competent authorities."
+          },
+          "kyc": {
+            "title": "KYC/AML on all parties",
+            "body": "Identification and qualification of sellers, buyers and intermediaries, including ultimate beneficial owners."
+          },
+          "provenance": {
+            "title": "Provenance documentation",
+            "body": "Documented chain of custody from origin to delivery, in line with the OECD Due Diligence Guidance for Responsible Supply Chains of Minerals."
+          },
+          "sanctions": {
+            "title": "Sanctions and restricted lists",
+            "body": "Screening of parties, routes and origins against OFAC, European Union and UN lists."
+          }
+        },
+        "warning": "Transactions without proof of legal origin are not pursued."
+      }
+    },
+    "cta": {
+      "title": "Ready to start an enquiry?",
+      "description": "Tell us the product, specification, destination and intended Incoterm. Our team will get back to you with the next steps, after qualification."
+    },
+    "jsonld": {
+      "name": "Representation and brokerage of food commodities and precious metals",
+      "serviceType": "Commercial brokerage of agricultural commodities, animal protein and precious metals",
+      "catalogName": "Food commodities, gold and precious metals"
+    }
+  },
+  "DesignSystem": {
+    "eyebrow": "Internal use · not indexed",
+    "title": "Design system",
+    "description": "Design tokens and base components for the A.F Diamond International website. Temporary page for visual review.",
+    "sections": {
+      "colors": "Colors",
+      "typography": "Typography",
+      "buttons": "Buttons",
+      "eyebrows": "Eyebrows",
+      "titles": "Section titles",
+      "cards": "Cards",
+      "badges": "Badges",
+      "tokens": "Radii and shadows"
+    },
+    "colors": {
+      "navy900": "Deep navy (primary)",
+      "navy950": "Dark navy",
+      "gold500": "Gold (accent/CTA)",
+      "gold700": "Accessible gold (light backgrounds)",
+      "white": "White",
+      "offwhite": "Off-white",
+      "forest900": "Dark green (food commodities)",
+      "graphite900": "Graphite (gold)"
+    },
+    "typography": {
+      "display": "Technical strength in every deal",
+      "heading": "Brokerage with operational security",
+      "body": "We bridge qualified buyers and suppliers, handling every step with formal contracts, KYC/AML due diligence and verifiable documentation.",
+      "small": "Helper text — Inter 14px"
+    },
+    "buttons": {
+      "onLight": "On light background",
+      "onDark": "On dark background",
+      "sizes": "Sizes",
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large",
+      "noArrow": "No arrow",
+      "outline": "View services",
+      "dark": "About the company"
+    },
+    "titles": {
+      "eyebrow": "Our services",
+      "title": "End-to-end representation and brokerage",
+      "description": "From counterparty qualification to contract execution, we support every stage of the negotiation."
+    },
+    "cards": {
+      "petroleum": {
+        "title": "Petroleum products",
+        "body": "Representation with petroleum product suppliers for qualified international buyers."
+      },
+      "food": {
+        "title": "Food commodities",
+        "body": "Sugar, soybeans, corn, coffee, cotton and animal protein, including Halal requirements through certified partners."
+      },
+      "gold": {
+        "title": "Gold and precious metals",
+        "body": "Brokerage of transactions with verifiable origin documentation and compliance with international sanctions."
+      }
+    },
+    "badges": {
+      "kyc": "KYC/AML",
+      "sanctions": "OFAC · EU · UN",
+      "onRequest": "On request",
+      "food": "Food",
+      "gold": "Gold"
+    },
+    "tokens": {
+      "radius": "Radius",
+      "shadow": "Shadow"
+    }
+  }
+}
