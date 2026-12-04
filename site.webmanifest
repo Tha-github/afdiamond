@@ -2,8 +2,8 @@
   "name": "A.F diamond",
   "short_name": "A.F diamond",
   "start_url": "./",
-  "theme_color": "#0E0E10",
-  "background_color": "#0E0E10",
+  "theme_color": "#021a33",
+  "background_color": "#021a33",
   "icons": [
     {
       "src": "./icon-192.png",
