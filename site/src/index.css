@@ -1,0 +1,154 @@
+/* Classes geradas apenas a partir de src/ (não varre docs/, scripts/, qa/) */
+@import 'tailwindcss' source('.');
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('@fontsource-variable/montserrat/files/montserrat-latin-wght-italic.woff2') format('woff2');
+}
+
+/* Tokens de design (fonte: CLAUDE.md) */
+@theme inline {
+  --color-black-matte: var(--black-matte);
+  --color-black-deep: var(--black-deep);
+  --color-black-surface: var(--black-surface);
+  --color-black-line: var(--black-line);
+  --color-gold-solid: var(--gold-solid);
+  --color-gold-light-surface: var(--gold-start);
+  --color-offwhite: #f6f4ef;
+  --color-forest: #14532d;
+
+  --font-sans: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Eyebrows em caixa-alta com letter-spacing largo */
+  --tracking-eyebrow: 0.2em;
+}
+
+:root {
+  --black-matte: #021a33;
+  --black-deep: #00162b;
+  --black-surface: #0c2c4c;
+  --black-line: rgba(255, 255, 255, 0.08);
+  --gold-start: #8A6A1F;
+  --gold-solid: #C9A24A;
+  --gold-highlight: #F3E2A0;
+  --gold-gradient: linear-gradient(135deg,
+    var(--gold-start) 0%, var(--gold-solid) 25%, var(--gold-highlight) 50%,
+    var(--gold-solid) 75%, var(--gold-start) 100%);
+
+  /* Altura do header fixo (72px mobile / 88px desktop) */
+  --header-h: 72px;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 88px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Âncoras de seção não ficam escondidas atrás do header fixo */
+section[id],
+[id].anchor {
+  scroll-margin-top: var(--header-h);
+}
+
+body {
+  @apply bg-white font-sans font-medium text-black-surface antialiased;
+}
+
+/* Dois anéis mantêm o foco visível em superfícies claras, escuras e sobre imagens. */
+:is(a[href], button):focus-visible {
+  outline: 2px solid var(--gold-start);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px white;
+}
+
+/* Movimento reduzido: sem rolagem suave, transições ou animações */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@utility bg-gold-gradient {
+  background-image: var(--gold-gradient);
+}
+
+@utility text-gold-gradient {
+  color: var(--gold-solid);
+
+  @supports (background-clip: text) or (-webkit-background-clip: text) {
+    background-image: var(--gold-text-gradient, var(--gold-gradient));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+@utility whatsapp-gradient-border {
+  border: 2px solid transparent;
+  background: linear-gradient(var(--black-matte), var(--black-matte)) padding-box,
+    var(--gold-gradient) border-box;
+}
+
+@utility stroke-gold-gradient {
+  stroke: url(#gold-grad) var(--gold-start);
+}
+
+.eyebrow {
+  color: var(--gold-start);
+}
+
+.eyebrow-dark {
+  color: var(--gold-solid);
+}
+
+.eyebrow-dark.text-gold-gradient,
+#hero-title .text-gold-gradient {
+  --gold-text-gradient: linear-gradient(135deg, var(--gold-solid), var(--gold-highlight), var(--gold-solid));
+}
+
+.gold-button {
+  background-color: var(--gold-solid);
+  /* Clareia os extremos para manter contraste AA com o texto em preto fosco. */
+  background-image: linear-gradient(rgb(255 255 255 / 18%), rgb(255 255 255 / 18%)), var(--gold-gradient);
+  background-size: 140% 100%;
+  background-position: left center;
+  transition: background-position 200ms ease;
+}
+
+.gold-button:hover {
+  background-position: right center;
+}
+
+@media (forced-colors: active) {
+  .text-gold-gradient {
+    -webkit-text-fill-color: currentColor;
+  }
+
+  .stroke-gold-gradient {
+    stroke: currentColor;
+  }
+}
