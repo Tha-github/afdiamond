@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tha-github.github.io/afdiamond/sitemap.xml
+Sitemap: https://afdiamondinternational.com.br/sitemap.xml
