@@ -81,7 +81,7 @@ export function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-40 h-[var(--header-h)] border-b border-black-matte/10 bg-white transition-shadow duration-300 ${
+      className={`fixed inset-x-0 top-0 z-40 h-[var(--header-h)] border-b border-white/10 bg-black-matte text-white transition-shadow duration-300 ${
         scrolled ? 'shadow-[0_2px_16px_color-mix(in_srgb,var(--black-matte)_8%,transparent)]' : ''
       }`}
     >
@@ -90,7 +90,7 @@ export function Header() {
           href="#inicio"
           className="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-light-surface"
         >
-          <Logo />
+          <Logo transparent />
         </a>
 
         {/* Desktop */}
@@ -105,8 +105,8 @@ export function Header() {
                     aria-current={isActive ? 'location' : undefined}
                     className={`relative py-2 font-sans text-[15px] font-normal transition-colors duration-200 after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:bg-gold-gradient focus-visible:after:scale-x-100 after:transition-transform after:duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-light-surface ${
                       isActive
-                        ? 'text-black-matte after:scale-x-100'
-                        : 'text-black-matte/75 after:scale-x-0 hover:text-black-matte hover:after:scale-x-100'
+                        ? 'after:scale-x-100'
+                        : 'after:scale-x-0 hover:after:scale-x-100'
                     }`}
                   >
                     {item.label}
@@ -122,7 +122,7 @@ export function Header() {
             {([["pt-BR", "PT", "Português"], ["en", "EN", "English"]] as const).map(([locale, label, name]) => (
               <button key={locale} type="button" lang={locale} aria-label={`${label} — ${name}`} aria-pressed={language === locale}
                 onClick={() => changeLanguage(locale)}
-                className="min-h-11 min-w-11 rounded-sm text-xs font-bold text-black-matte hover:bg-black-matte/5 aria-pressed:bg-black-matte aria-pressed:text-white">
+                className="min-h-11 min-w-11 rounded-sm text-xs font-bold text-white hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white aria-pressed:bg-white aria-pressed:text-black-matte">
                 {label}
               </button>
             ))}
@@ -144,7 +144,7 @@ export function Header() {
           aria-expanded={open}
           aria-controls={DRAWER_ID}
           onClick={() => setOpen((v) => !v)}
-          className="-mr-2 inline-flex h-11 w-11 items-center justify-center rounded-sm text-black-matte focus-visible:outline-2 focus-visible:outline-gold-light-surface lg:hidden"
+          className="-mr-2 inline-flex h-11 w-11 items-center justify-center rounded-sm focus-visible:outline-2 focus-visible:outline-gold-light-surface lg:hidden"
         >
           <GoldIcon icon={Menu} className="h-7 w-7" strokeWidth={1.75} />
         </button>
@@ -164,18 +164,18 @@ export function Header() {
           aria-modal="true"
           aria-label={header.menuTitle}
           onKeyDown={onDrawerKeyDown}
-          className={`fixed inset-0 z-50 flex flex-col bg-white duration-300 ease-out motion-reduce:transition-none ${
+          className={`fixed inset-0 z-50 flex flex-col bg-black-matte duration-300 ease-out motion-reduce:transition-none ${
             // Abrindo: visível já no 1º frame (para receber foco). Fechando: some só ao fim do slide.
             open ? 'visible translate-x-0 transition-transform' : 'invisible translate-x-full transition-[transform,visibility]'
           }`}
         >
-          <div className="flex h-[var(--header-h)] shrink-0 items-center justify-between border-b border-black-matte/10 px-5">
-            <Logo />
+          <div className="flex h-[var(--header-h)] shrink-0 items-center justify-between border-b border-white/10 px-5">
+            <Logo transparent />
             <button
               type="button"
               aria-label={header.closeMenu}
               onClick={() => close()}
-              className="-mr-2 inline-flex h-11 w-11 items-center justify-center rounded-sm text-black-matte focus-visible:outline-2 focus-visible:outline-gold-light-surface"
+              className="-mr-2 inline-flex h-11 w-11 items-center justify-center rounded-sm focus-visible:outline-2 focus-visible:outline-gold-light-surface"
             >
               <GoldIcon icon={X} className="h-7 w-7" strokeWidth={1.75} />
             </button>
@@ -186,13 +186,13 @@ export function Header() {
               {header.nav.map((item) => {
                 const isActive = active === item.id;
                 return (
-                  <li key={item.id} className="border-b border-black-matte/10">
+                  <li key={item.id} className="border-b border-white/10">
                     <a
                       href={`#${item.id}`}
                       aria-current={isActive ? 'location' : undefined}
                       onClick={() => close(false)}
                       className={`relative flex items-center gap-3 py-4 after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:origin-left after:bg-gold-gradient after:transition-transform focus-visible:after:scale-x-100 font-sans text-[17px] font-normal focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-light-surface ${
-                        isActive ? 'text-black-matte after:scale-x-100' : 'text-black-matte/75 after:scale-x-0 hover:after:scale-x-100'
+                        isActive ? 'after:scale-x-100' : 'after:scale-x-0 hover:after:scale-x-100'
                       }`}
                     >
                       <span
@@ -207,7 +207,7 @@ export function Header() {
             </ul>
           </nav>
 
-          <div className="shrink-0 border-t border-black-matte/10 p-5">
+          <div className="shrink-0 border-t border-white/10 p-5">
             <a
               href={ctaHref}
               target="_blank"

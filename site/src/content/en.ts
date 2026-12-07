@@ -89,7 +89,6 @@ export const en: Copy = {
     role: 'Lawyer | International commercial contracts',
     bio: [
       'Ahmed Farouk is an Egyptian lawyer who works on international commercial contracts and oversees negotiations led by A.F diamond.',
-      'He assists with the preparation and review of commercial contracts.',
     ],
     cta: { label: 'Talk to us on WhatsApp' },
   },

@@ -24,6 +24,7 @@ export interface SiteImages {
   gold: ImageAsset;
   finalCta: ImageAsset;
   ceo: ImageAsset;
+  internationalFlags: ImageAsset;
 }
 
 export const images: SiteImages = {
@@ -117,10 +118,17 @@ export const images: SiteImages = {
       'linear-gradient(170deg, var(--black-surface), #414143 52%, var(--black-deep) 100%)',
   },
   ceo: {
-    src: import.meta.env.BASE_URL + 'images/leadership/ahmedfarouk.png',
+    src: import.meta.env.BASE_URL + 'images/leadership/responsavel1.png',
     alt: 'Ahmed Farouk',
-    width: 900,
-    height: 1600,
+    width: 1669,
+    height: 942,
+    fallback: 'var(--black-surface)',
+  },
+  internationalFlags: {
+    src: import.meta.env.BASE_URL + 'images/leadership/responsavel2.png',
+    alt: '',
+    width: 1536,
+    height: 1024,
     fallback: 'var(--black-surface)',
   },
 };

@@ -15,18 +15,19 @@ export function Hero() {
       aria-labelledby="hero-title"
       className="relative isolate flex min-h-[620px] flex-col overflow-hidden bg-black-matte md:min-h-[680px] md:flex-row md:items-center lg:min-h-[max(700px,min(860px,calc(100svh-var(--header-h))))]"
     >
-      <div aria-hidden="true" className="relative order-last -z-10 min-h-[250px] grow md:absolute md:inset-0 md:left-1/2">
-        <img
-          src={img.src}
-          alt={img.alt}
-          width={img.width}
-          height={img.height}
-          // React 18 não reconhece `fetchPriority`; atributo HTML em minúsculas
-          {...{ fetchpriority: 'high' }}
-          decoding="async"
-          className="absolute inset-0 h-full w-full object-cover object-center"
-        />
-        <div className="absolute inset-0 bg-[linear-gradient(to_bottom,var(--black-matte),transparent_42%)] md:bg-[linear-gradient(to_right,var(--black-matte),transparent_24%)]" />
+      <div aria-hidden="true" className="relative order-last -z-10 min-h-[250px] grow md:absolute md:inset-0 md:left-[32%]">
+        <div className="absolute inset-x-0 -top-24 bottom-0 [mask-image:linear-gradient(to_bottom,transparent_15%,rgb(0_0_0/0.12)_31%,rgb(0_0_0/0.72)_57%,black_74%)] md:inset-0 md:[mask-image:linear-gradient(to_right,transparent,rgb(0_0_0/0.15)_18%,rgb(0_0_0/0.8)_46%,black_65%)]">
+          <img
+            src={img.src}
+            alt={img.alt}
+            width={img.width}
+            height={img.height}
+            // React 18 não reconhece `fetchPriority`; atributo HTML em minúsculas
+            {...{ fetchpriority: 'high' }}
+            decoding="async"
+            className="absolute inset-0 h-full w-full object-cover object-center"
+          />
+        </div>
       </div>
 
       <div className="mx-auto w-full max-w-[1280px] px-5 pt-12 pb-6 sm:px-8 md:py-20 lg:px-10">

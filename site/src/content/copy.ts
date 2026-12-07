@@ -206,7 +206,6 @@ export const pt: Copy = {
     role: 'Advogado | Contratos comerciais internacionais',
     bio: [
       'Advogado egípcio com atuação em contratos comerciais internacionais, acompanha as negociações conduzidas pela A.F diamond.',
-      'Acompanha a preparação e a revisão dos contratos comerciais.',
     ],
     cta: {
       label: 'Converse pelo WhatsApp',
